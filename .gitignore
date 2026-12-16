@@ -1,0 +1,22 @@
+# Dependencies
+node_modules/
+
+# Local environment and secrets
+.env
+.env.*
+!.env.example
+
+# Local library data
+data/
+
+# Logs and generated output
+*.log
+npm-debug.log*
+coverage/
+dist/
+
+# Operating system and editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
