@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>BookManager | Painel</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header id="site-nav"></header>
+  <main class="page">
+    <div class="page-heading">
+      <div><p class="eyebrow">VISÃO GERAL</p><h1>Painel da biblioteca</h1><p id="welcome" class="muted"></p></div>
+    </div>
+    <div id="message" class="message" role="status" hidden></div>
+    <section class="stats" aria-label="Resumo do catálogo">
+      <article class="stat-card"><span>Livros</span><strong id="book-count">—</strong></article>
+      <article class="stat-card"><span>Autores</span><strong id="author-count">—</strong></article>
+      <article class="stat-card"><span>Categorias</span><strong id="category-count">—</strong></article>
+    </section>
+    <section class="welcome-card">
+      <h2>Seu catálogo, em um só lugar</h2>
+      <p>Cadastre obras, mantenha autores e categorias atualizados e consulte os relacionamentos do acervo.</p>
+      <a class="button-link" href="livros.html">Gerenciar livros</a>
+    </section>
+  </main>
+  <script type="module" src="js/dashboard.js"></script>
+</body>
+</html>

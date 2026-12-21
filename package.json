@@ -1,16 +1,20 @@
 {
-  "name": "trabalho-final-webii",
+  "name": "bookmanager",
   "version": "1.0.0",
-  "description": "",
-  "license": "ISC",
-  "author": "francisco",
+  "private": true,
   "type": "module",
-  "main": "index.js",
   "scripts": {
-    "start": "node index.js",
-    "test": "node --test"
+    "start": "node backend/index.js",
+    "dev": "node --watch backend/index.js",
+    "test": "node --test",
+    "db:seed": "node backend/database/seed.js"
   },
   "dependencies": {
-    "express": "^5.3.0"
+    "bcrypt": "^6.0.0",
+    "cors": "^2.8.5",
+    "dotenv": "^16.4.7",
+    "express": "^5.3.0",
+    "jsonwebtoken": "^9.0.2",
+    "mysql2": "^3.14.0"
   }
 }

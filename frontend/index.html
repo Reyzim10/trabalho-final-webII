@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>BookManager | Entrar</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body class="login-page">
+  <main class="login-card">
+    <a class="brand" href="index.html">Book<span>Manager</span></a>
+    <p class="muted">Gerenciamento simples para sua biblioteca.</p>
+    <div id="message" class="message" role="status" hidden></div>
+    <form id="login-form" class="stack">
+      <h1>Acessar sua conta</h1>
+      <label>E-mail<input name="email" type="email" autocomplete="username" required></label>
+      <label>Senha<input name="senha" type="password" autocomplete="current-password" required></label>
+      <button type="submit">Entrar</button>
+    </form>
+    <details>
+      <summary>Precisa criar uma conta de funcionário?</summary>
+      <form id="register-form" class="stack compact">
+        <label>Nome<input name="nome" required></label>
+        <label>E-mail<input name="email" type="email" required></label>
+        <label>Senha (mínimo 8 caracteres)<input name="senha" type="password" minlength="8" required></label>
+        <button type="submit" class="button-secondary">Criar conta</button>
+      </form>
+    </details>
+  </main>
+  <script type="module" src="js/auth.js"></script>
+</body>
+</html>

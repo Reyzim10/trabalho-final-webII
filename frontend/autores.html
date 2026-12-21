@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>BookManager | Autores</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header id="site-nav"></header>
+  <main class="page">
+    <div class="page-heading"><div><p class="eyebrow">CATÁLOGO</p><h1>Autores</h1><p class="muted">Cadastre autores e consulte suas obras associadas.</p></div></div>
+    <div id="message" class="message" role="status" hidden></div>
+    <div class="content-grid">
+      <section class="panel">
+        <h2 id="form-title">Cadastrar autor</h2>
+        <form id="author-form" class="stack">
+          <label>Nome<input name="nome" required></label>
+          <label>Nacionalidade<input name="nacionalidade"></label>
+          <button type="submit">Salvar autor</button>
+          <button id="cancel-edit" type="button" class="button-secondary" hidden>Cancelar edição</button>
+        </form>
+      </section>
+      <section class="panel">
+        <h2>Autores cadastrados</h2>
+        <div class="table-wrap"><table id="authors-table"></table></div>
+        <div id="author-books" class="muted" aria-live="polite"></div>
+      </section>
+    </div>
+  </main>
+  <script type="module" src="js/autores.js"></script>
+</body>
+</html>

@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>BookManager | Livros</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header id="site-nav"></header>
+  <main class="page">
+    <div class="page-heading"><div><p class="eyebrow">CATÁLOGO</p><h1>Livros</h1><p class="muted">Gerencie as obras e seus relacionamentos.</p></div></div>
+    <div id="message" class="message" role="status" hidden></div>
+    <div class="content-grid">
+      <section class="panel">
+        <h2 id="form-title">Cadastrar livro</h2>
+        <form id="book-form" class="stack">
+          <label>Título<input name="titulo" required></label>
+          <label>ISBN<input name="isbn"></label>
+          <label>Ano de publicação<input name="ano_publicacao" type="number" min="1" required></label>
+          <label>Categoria<select name="categoria_id" required></select></label>
+          <label>Autores</label><div id="author-options" class="checkbox-list"></div>
+          <button type="submit">Salvar livro</button>
+          <button id="cancel-edit" type="button" class="button-secondary" hidden>Cancelar edição</button>
+        </form>
+      </section>
+      <section class="panel">
+        <h2>Acervo</h2>
+        <div class="table-wrap"><table id="books-table"></table></div>
+      </section>
+    </div>
+  </main>
+  <script type="module" src="js/livros.js"></script>
+</body>
+</html>
