@@ -28,7 +28,7 @@ backend/
 frontend/
   css/             Estilos responsivos
   js/              Integração com a API
-  *.html           Login, painel e telas de catálogo
+  html/           Login, painel e telas de catálogo
 docs/der.png       Diagrama entidade-relacionamento
 ```
 
