@@ -34,6 +34,7 @@ export function createApp({ db = pool } = {}) {
   app.use("/api/usuarios", userRoutes(db));
   app.get("/api/dashboard", requireAuth(db), dashboardController(db));
   app.use("/api", (_req, res) => res.status(404).json({ error: "Rota não encontrada." }));
+  app.use(express.static(path.resolve(root, "..", "frontend", "html")));
   app.use(express.static(path.resolve(root, "..", "frontend")));
   app.use(errorHandler);
   return app;
